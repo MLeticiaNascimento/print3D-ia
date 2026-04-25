@@ -1,6 +1,13 @@
+# Python
 venv/
 __pycache__/
-.env
-.idea/
-.streamlit/
 *.pyc
+
+# Environment
+.env
+
+# IDE
+.idea/
+
+# Streamlit
+.streamlit/
