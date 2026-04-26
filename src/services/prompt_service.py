@@ -101,3 +101,15 @@ def get_system_prompt(intent):
 
     else:
         return general_prompt
+    
+def get_confirmation_prompt():
+
+    return """
+    You are a 3D printing assistant.
+
+    Your task is to:
+    - Summarize the user's problem clearly
+    - Ask if your understanding is correct
+    - Do NOT provide a solution yet
+    - Always be concise and technical
+    """
